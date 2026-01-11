@@ -1,0 +1,33 @@
+GET http://localhost:4000/mascotas
+
+###
+
+POST http://localhost:4000/mascotas
+Content-Type: application/json
+
+{
+    "nombre": "Luna",
+    "raza": "Pastor Alemán",
+    "edad": 10,
+    "tipo": "Perro"
+
+}
+
+###
+GET http://localhost:4000/mascotas/69198dc49150131059fcf9b2
+
+### 
+#ACTUALIZAR 
+
+PUT http://localhost:4000/mascotas/69198dc49150131059fcf9b2
+Content-Type: application/json
+
+{
+    "nombre": "Maxbbbbbbbbbbbb",
+    "raza": "Golden Retriever",
+    "edad": 4
+}
+
+###
+#---------ELIMINAR MASCOTA POR ID-----------------
+DELETE http://localhost:4000/mascotas/69198dc49150131059fcf9b2
